@@ -1,46 +1,55 @@
-# supershell
+<div align="center">
 
-Barless Hyprland + Quickshell rice. Hold **Super**, everything shows up. Let go, it's gone.
+<img src="demo/header.svg" alt="supershell" width="100%">
 
-<!-- screenshots/overlay.png -->
+<a href="demo/supershell.mp4"><img src="demo/preview.webp" alt="supershell demo" width="100%"></a>
 
-## Dependencies
+</div>
 
-`hyprland` (0.55+) · `quickshell` (0.3+) · `hypridle` · `mpvpaper` · `mpv` · `socat` · `wl-clipboard` · `cliphist` · `playerctl` · `wireplumber` · `brightnessctl` · `networkmanager` · `bluez` · `qt6-multimedia` · `python` · `jq` · `imagemagick` · `ffmpeg` · Inter · Geist Mono · Bibata cursor
-
-Default apps are `kitty` and `thunar`. To use your own, change them in `hypr/hyprland.lua` and `quickshell/services/Apps.qml`.
-
-Optional: `hyprshot` · `hyprpicker` · `gpu-screen-recorder` · `tailscale` · `librepods`
-
-Your user needs to be in the `input` group for the Super overlay:
-
-```sh
-sudo usermod -aG input $USER
-```
-
-## Install
+## install
 
 ```sh
 git clone https://github.com/d1rshan/supershell ~/supershell
 cd ~/supershell && ./install.sh
+sudo usermod -aG input $USER   # for the Super overlay; log out and back in
 ```
 
-Put wallpapers in `~/Pictures/Walls`.
+Existing `~/.config/hypr` and `~/.config/quickshell` are backed up first. Put wallpapers in `~/Pictures/Walls`.
 
-## Keybinds
+<details>
+<summary>dependencies</summary>
 
-Super runs the overlay. Window binds are on Left Alt (Right Alt stays normal).
+<br>
 
-| Key | Action |
+`hyprland` (0.55+) · `quickshell` (0.3+) · `hypridle` · `mpvpaper` · `mpv` · `socat` · `wl-clipboard` · `cliphist` · `playerctl` · `wireplumber` · `brightnessctl` · `networkmanager` · `bluez` · `qt6-multimedia` · `python` · `jq` · `imagemagick` · `ffmpeg` · Inter · Geist Mono · Bibata cursor
+
+Optional: `hyprshot` · `hyprpicker` · `gpu-screen-recorder` · `slurp` · `tailscale` · `librepods`
+
+Default apps are `kitty` and `thunar`. Change them in `hypr/hyprland.lua` and `quickshell/services/Apps.qml`.
+
+</details>
+
+## keybinds
+
+| Keys | Action |
 | --- | --- |
-| hold `Super` | overlay |
-| `Super + R / V / N` | launcher / clipboard / notifications |
-| `Super + W / B` | wifi / bluetooth |
-| `Super + Y` | wallpapers |
-| `Super + L` | lock |
-| `Super + 1-0` | workspace |
-| `Alt + Return / E` | terminal / files |
-| `Alt + Q` | close |
-| `Alt + F` | maximize |
-| `Alt + H J K L` | focus |
-| `Alt + S` | screenshot |
+| hold <kbd>Super</kbd> | overlay |
+| <kbd>Super</kbd> + <kbd>R</kbd> / <kbd>V</kbd> / <kbd>N</kbd> | launcher / clipboard / notifications |
+| <kbd>Super</kbd> + <kbd>W</kbd> / <kbd>B</kbd> | Wi-Fi / Bluetooth |
+| <kbd>Super</kbd> + <kbd>Y</kbd> | wallpapers |
+| <kbd>Super</kbd> + <kbd>L</kbd> | lock |
+| <kbd>Super</kbd> + <kbd>1</kbd>–<kbd>0</kbd> | workspace |
+| <kbd>Alt</kbd> + <kbd>Return</kbd> / <kbd>E</kbd> | terminal / files |
+| <kbd>Alt</kbd> + <kbd>Q</kbd> / <kbd>F</kbd> | close / maximize |
+| <kbd>Alt</kbd> + <kbd>H J K L</kbd> | focus |
+| <kbd>Alt</kbd> + <kbd>S</kbd> | screenshot |
+
+<sub>Alt is Left Alt. The rest are in <code>hypr/hyprland.lua</code>.</sub>
+
+---
+
+<div align="center">
+
+<sub><a href="LICENSE">MIT</a> © d1rshan</sub>
+
+</div>
