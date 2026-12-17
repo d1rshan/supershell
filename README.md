@@ -2,12 +2,7 @@
 
 <img src="demo/header.svg" alt="supershell" width="100%">
 
-A barless Hyprland + Quickshell rice.<br>
-Hold <kbd>Super</kbd>, everything shows up. Let go, it's gone.
-
 <a href="demo/supershell.mp4"><img src="demo/preview.webp" alt="supershell demo" width="100%"></a>
-
-<sub><a href="demo/supershell.mp4">full video with sound</a></sub>
 
 </div>
 
